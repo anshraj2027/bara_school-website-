@@ -1,43 +1,182 @@
- 
+
 <!DOCTYPE html>
 <html lang="hi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>उच्च माध्यमिक विद्यालय बारा</title>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,sans-serif;background:#f3f6fc;color:#17243a}
-header{background:white;padding:18px;display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:28px}
-h2{color:#10264b}
-nav a{margin:5px;color:#10264b;text-decoration:none}
-.hero{background:linear-gradient(120deg,#071b38,#1764a5);color:white;text-align:center;padding:80px 15px}
-.hero h1{font-size:36px;margin:20px}
-.hero p{line-height:2}
-.btn{display:inline-block;margin-top:25px;background:#e8b94e;color:#10264b;padding:13px 22px;border-radius:8px;text-decoration:none}
-section{padding:50px 7%}
-.heading{text-align:center;margin-bottom:25px}
-.card{background:white;padding:25px;border-radius:12px;margin:15px 0;box-shadow:0 5px 20px #0001}
-footer{background:#071b38;color:white;text-align:center;padding:25px}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+body{
+  font-family:Arial,sans-serif;
+  background:#f2f6fc;
+  color:#222;
+  line-height:1.6;
+}
+header{
+  background:#073b75;
+  color:white;
+  text-align:center;
+  padding:25px 10px;
+}
+header h1{font-size:25px;}
+header p{font-size:14px;}
+nav{
+  background:#052c55;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+nav a{
+  color:white;
+  text-decoration:none;
+  padding:13px 15px;
+}
+nav a:hover{background:#1684d8;}
+.hero{
+  background:linear-gradient(120deg,#0755a0,#16a0d2);
+  color:white;
+  text-align:center;
+  padding:65px 15px;
+}
+.hero h2{font-size:30px;}
+.hero p{margin:12px 0;}
+.btn{
+  display:inline-block;
+  background:#ffcc00;
+  color:#222;
+  padding:10px 20px;
+  border-radius:6px;
+  text-decoration:none;
+  margin-top:12px;
+  font-weight:bold;
+}
+section{
+  padding:45px 16px;
+  max-width:1000px;
+  margin:auto;
+}
+.heading{
+  text-align:center;
+  color:#073b75;
+  margin-bottom:25px;
+}
+.card{
+  background:white;
+  padding:20px;
+  margin:15px 0;
+  border-radius:10px;
+  box-shadow:0 3px 12px #00000012;
+}
+.card h3{color:#0755a0;margin-bottom:8px;}
+footer{
+  background:#052c55;
+  color:white;
+  text-align:center;
+  padding:25px 10px;
+}
 </style>
 </head>
+
 <body>
-<header>
-<div class="logo">🏫</div>
-<h2>उच्च माध्यमिक विद्यालय बारा</h2>
+
+<header id="home">
+  <h1>उच्च माध्यमिक विद्यालय बारा</h1>
+  <p>शिक्षा • संस्कार • उज्ज्वल भविष्य</p>
 </header>
-<nav style="text-align:center;padding:15px">
-<a href="#home">होम</a>
-<a href="#about">परिचय</a>
-<a href="#study">शिक्षा</a>
-<a href="#contact">संपर्क</a>
+
+<nav>
+  <a href="#home">होम</a>
+  <a href="#about">परिचय</a>
+  <a href="#study">शिक्षा</a>
+  <a href="#principal">प्रधानाचार्य</a>
+  <a href="#notice">सूचना</a>
+  <a href="#contact">संपर्क</a>
 </nav>
-<div class="hero" id="home">
-<h1>उच्च माध्यमिक विद्यालय बारा</h1>
-<p>शिक्षा • संस्कार • सफलता</p>
-<p>ज्ञान के साथ उज्ज्वल भविष्य की ओर।</p>
-<a class="btn" href="#about">हमारे विद्यालय के बारे में</a>
+
+<div class="hero">
+  <h2>हमारे विद्यालय में आपका स्वागत है</h2>
+  <p>ज्ञान, अनुशासन और सफलता की ओर एक कदम।</p>
+  <a href="#about" class="btn">और जानें</a>
 </div>
+
+<section id="about">
+  <div class="heading">
+    <h2>विद्यालय का परिचय</h2>
+  </div>
+  <div class="card">
+    <h3>हमारा विद्यालय</h3>
+    <p>
+      उच्च माध्यमिक विद्यालय बारा में आपका स्वागत है।
+      हमारा उद्देश्य विद्यार्थियों को अच्छी शिक्षा,
+      अनुशासन और बेहतर भविष्य के लिए प्रेरित करना है।
+    </p>
+  </div>
+</section>
+
+<section id="study">
+  <div class="heading">
+    <h2>हमारी शिक्षा व्यवस्था</h2>
+  </div>
+  <div class="card">
+    <h3>माध्यमिक शिक्षा</h3>
+    <p>कक्षा 9वीं और 10वीं के विद्यार्थियों के लिए शिक्षा।</p>
+  </div>
+  <div class="card">
+    <h3>उच्च माध्यमिक शिक्षा</h3>
+    <p>कक्षा 11वीं और 12वीं के विद्यार्थियों के लिए शिक्षा।</p>
+  </div>
+</section>
+
+<section id="principal">
+  <div class="heading">
+    <h2>हमारे प्रधानाचार्य</h2>
+  </div>
+  <div class="card">
+    <h3>श्री अजय कुमार</h3>
+    <p>प्रधानाचार्य</p>
+    <p>विद्यालय के शैक्षणिक एवं अनुशासन संबंधी कार्यों का मार्गदर्शन।</p>
+  </div>
+</section>
+
+<section id="notice">
+  <div class="heading">
+    <h2>महत्वपूर्ण सूचनाएँ</h2>
+  </div>
+  <div class="card">
+    <h3>विद्यालय सूचना</h3>
+    <p>विद्यालय से संबंधित नई सूचनाएँ यहाँ प्रकाशित की जाएँगी।</p>
+  </div>
+  <div class="card">
+    <h3>परीक्षा सूचना</h3>
+    <p>परीक्षा और समय-सारणी से जुड़ी जानकारी यहाँ मिलेगी।</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="heading">
+    <h2>संपर्क करें</h2>
+  </div>
+  <div class="card">
+    <h3>विद्यालय का पता</h3>
+    <p>उच्च माध्यमिक विद्यालय बारा</p>
+    <p>बारा, फारबिसगंज, अररिया, बिहार</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 उच्च माध्यमिक विद्यालय बारा</p>
+  <p>Designed by Ansh Raj</p>
+</footer>
+
 </body>
 </html>
